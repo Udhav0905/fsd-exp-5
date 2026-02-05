@@ -1,0 +1,1 @@
+import{j as o}from"./index-eYiEmSS1.js";function t(){return o.jsxs("div",{children:[o.jsx("h3",{children:"About Component"}),o.jsx("p",{children:"This component is loaded lazily."})]})}export{t as default};
